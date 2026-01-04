@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Recharger - E-Wallet</title>
+    <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+
+    <div class="card">
+    <h2>Recharger mon compte</h2>
+    
+    <label for="selectCarte">Choisir la carte à créditer :</label>
+    <select id="selectCarte">
+        </select>
+
+    <input type="number" id="montant" placeholder="Montant à ajouter (DH)">
+    
+    <button id="btnRecharger">Confirmer la recharge</button>
+    
+    <p id="message"></p>
+    
+    <br>
+        <a href="dashboard%20.html">Annuler et retour</a>
+    </div>
+
+    <script type="module" src="/src/Controller/Recharger.js"></script>
+
+</body>
+</html>
